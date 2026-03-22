@@ -1,0 +1,177 @@
+/* --- Base Styles, Reset & Smooth Scroll --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  line-height: 1.6;
+  color: #e2e8f0; /* Light gray text for readability */
+  background-color: #0f172a; /* Deep dark blue background */
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h1,
+h2,
+h3 {
+  color: #f8fafc; /* Crisp white for headings */
+  margin-bottom: 0.5rem;
+}
+
+a {
+  color: #60a5fa; /* Bright, vibrant blue for links */
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #93c5fd; /* Lighter blue on hover */
+  text-decoration: underline;
+}
+
+/* --- Layout & Sections --- */
+header {
+  text-align: center;
+  padding: 80px 0 40px; /* Reduced bottom padding to flow into the nav */
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+header h2 {
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #94a3b8; /* Muted slate for subtitle */
+  margin-bottom: 20px;
+}
+
+section {
+  margin-bottom: 60px;
+  /* This padding offsets the section slightly so the sticky nav doesn't cover the heading */
+  scroll-margin-top: 80px;
+}
+
+section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #334155; /* Subtle dark border */
+}
+
+/* --- Navigation Tabs --- */
+.navbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px 0;
+
+  position: sticky;
+  top: 0;
+  background-color: rgba(
+    15,
+    23,
+    42,
+    0.95
+  ); /* Matches background with a slight transparency */
+  backdrop-filter: blur(8px); /* Blurs the content scrolling underneath */
+  border-bottom: 1px solid #334155;
+  z-index: 1000;
+  margin-bottom: 50px;
+}
+
+.nav-link {
+  font-weight: 600;
+  color: #94a3b8; /* Muted text */
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #ffffff; /* White text on hover */
+  background-color: #1e293b; /* Slightly lighter dark blue background */
+  text-decoration: none;
+}
+
+/* --- Lists --- */
+ul {
+  list-style-position: inside;
+  margin-bottom: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+  color: #cbd5e1;
+}
+
+/* --- Project Cards --- */
+.project {
+  background: #1e293b; /* Card background - slightly lighter than the main body */
+  border: 1px solid #334155; /* Subtle border */
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.project:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.4); /* Stronger shadow on hover to make it lift */
+}
+
+.tech-stack {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #93c5fd; /* Soft light blue */
+  margin-bottom: 15px;
+}
+
+.project p:not(.tech-stack) {
+  margin-bottom: 20px;
+  color: #cbd5e1;
+}
+
+/* --- GitHub Button Style --- */
+.github-btn {
+  display: inline-block;
+  background-color: #2563eb; /* Strong primary blue */
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-top: 10px;
+  transition: background-color 0.2s ease;
+}
+
+.github-btn:hover {
+  background-color: #1d4ed8; /* Darker blue on hover */
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* --- Footer --- */
+footer {
+  text-align: center;
+  padding: 40px 0;
+  color: #64748b;
+  font-size: 0.9rem;
+  border-top: 1px solid #334155;
+  margin-top: 60px;
+}
